@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "name": "Andres Barros g",
+      "email": "andres@riwi.io",
+      "password": "1234",
+      "id": 1
+    },
+    {
+      "name": "yaila ustate",
+      "email": "yaila@riwi.io",
+      "password": "12345",
+      "id": 3
+    }
+  ]
+}
